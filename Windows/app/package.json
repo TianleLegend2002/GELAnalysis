@@ -1,0 +1,9 @@
+{
+  "name": "gelanalysis",
+  "productName": "GELAnalysis",
+  "copyright": "© 2026 GELAnalysis",
+  "version": "1.0.0-beta.1",
+  "description": "GELAnalysis desktop — sequencing library quality and visualization",
+  "main": "main.cjs",
+  "private": true
+}

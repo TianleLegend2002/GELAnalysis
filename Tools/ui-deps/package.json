@@ -1,0 +1,1 @@
+{"name":"gelanalysis-ui-deps","version":"1.0.0-beta.1","private":true,"dependencies":{"fflate":"0.8.4","indigo-ketcher":"1.49.0","openchemlib":"9.26.0"},"devDependencies":{"esbuild":"0.28.2"}}

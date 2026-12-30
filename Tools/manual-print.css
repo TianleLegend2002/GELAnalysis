@@ -1,0 +1,50 @@
+
+@page{size:A4;margin:0}
+html,body{margin:0!important;padding:0!important;overflow:visible!important;height:auto!important;width:auto!important;background:#fff!important;color:#172936;font-family:"Helvetica Neue","PingFang SC",Arial,sans-serif}
+#print{padding:0!important;display:block!important}
+.leaf{width:209.8mm;height:296.65mm;position:relative;display:grid;grid-template-rows:37px minmax(0,1fr) 25px;gap:22px;padding:39px 58px 32px;break-after:page;page-break-after:always;background:white}
+.leaf:last-child{break-after:auto;page-break-after:auto}
+.leaf>header,.leaf>footer{display:flex;align-items:center;gap:19px;font-size:12.4px;letter-spacing:.02em;color:#506674}
+.leaf>header{padding:0 0 12px;border-bottom:1px solid #b8c9d1}
+.leaf>header strong{font-weight:680;color:#193b50;letter-spacing:-.35px;font-size:16px}
+.leaf>footer{padding:6px 0 0;border-top:1px solid #d3dce1;font-size:11.5px;white-space:pre-wrap}
+.leaf>header span:last-child,.pageNum{margin-left:auto;font:11px Menlo,Consolas,monospace;letter-spacing:.04em}
+.leaf article.guideContent{min-height:0;max-width:none;margin:0;padding:0;line-height:1.55;font-size:14.6px;color:#24323b}
+.leaf a{color:#185677;text-decoration:none}
+.leaf .articleHead{display:flex;align-items:baseline;gap:14px;margin:4px 0 16px}
+.leaf .articleHead>span{color:#32647b;font-family:Menlo,Consolas,monospace;font-size:1.18em}
+.leaf .articleHead h1{font-size:1.85em;color:#152e3e;font-weight:600}
+.leaf .articleHead.continued h1{font-size:1.42em}
+.leaf p.intro{margin-bottom:1.25em;color:#405b6c;font-size:1.04em}
+.leaf p,.leaf li{font-size:1em;line-height:1.6;margin-bottom:.69em}
+.leaf ol{margin:10px 0 12px}
+.leaf dl{margin:0}
+.leaf dl+*:not(dl){margin-top:1.25em}
+.leaf dl>div{gap:15px;padding:.59em 0}
+.leaf .guideContent dt,.leaf .guideContent dd{font-size:.96em;line-height:1.55}
+.leaf .guideContent dt{color:#284f63}
+.leaf h2{font-size:1.18em;line-height:1.4;letter-spacing:-.1px;margin:1.3em 0 .65em}
+.leaf .guideTable{margin:8px auto 10px}
+#print .leaf .guideTable th,#print .leaf .guideTable td{font-size:.9em!important;line-height:1.4!important;padding:.45em .68em!important;color:#223544}
+#print .leaf .guideTable th{background:#ecf1f4}
+.leaf .guideShot{margin:1.2em auto 1.4em;text-align:center}
+.leaf .guideFocus{margin:auto;outline:1px solid #d2d9df;border-radius:2px}
+.leaf .guideMark{border-width:1.8px}
+.leaf figcaption{display:block;margin:.5em 0 0;color:#566c78;font-size:.85em;text-align:center}
+.leaf .litRow{padding:.64em 0;gap:12px}
+.leaf .litRow strong,.leaf .litRow p{font-size:.93em}
+.leaf .litRow p{line-height:1.48;margin:3px 0 0}
+.leaf .litRow a{font-family:Menlo,monospace;font-size:.78em}
+.leaf pre{font-size:.89em;padding:.85em 1em;background:#f2f5f6}
+.leaf .coverTitle{display:flex;gap:21px;align-items:center;margin:28px 0 40px}
+.leaf .coverTitle img{width:74px;display:block}
+.leaf .coverTitle h1{font-size:34px;letter-spacing:-.55px;color:#173348;font-weight:640}
+.leaf .coverTitle p{line-height:1.3;margin:6px 0 0;font-size:14px;color:#527082}
+.coverNav{border-block:1px solid #6f8995}
+.coverNav a{display:flex;gap:24px;align-items:center;color:#223847;border-bottom:1px solid #dde4e6;min-height:49px;text-decoration:none}
+.coverNav a:last-child{border:0}
+.coverNav b{font-size:15px;font-weight:530}
+.coverNav a span{font:13px Menlo,monospace;color:#32677c}
+.coverNav a span:last-child{margin-left:auto;color:#506570}
+.leaf p.fine{font-size:13px;color:#526570;margin-top:25px}
+

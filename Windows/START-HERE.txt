@@ -1,0 +1,61 @@
+GELAnalysis   /   Beta 1.0   /   Windows @ARCH@
+English  ·  简体中文  ·  © 2026 GELAnalysis
+
+打开应用
+
+首次打开默认使用英文。点右上角「中文」切换语言，点月亮或太阳切换深浅色。按橙框完成新手引导。按 Esc 或点「跳过引导」退出。之后可在「帮助 → 新手引导」或「操作手册」右上角重看。练习不会替换你的项目和导入结果。仅在选择另存并确认后保存示例工作簿。
+
+New profiles start in English. Switch languages or change the theme at the upper right. Both choices are remembered. Follow the highlights on first launch. Choose Skip tour or press Esc to exit. Replay from Help → Guided tour or the Manual. The exercise uses an independent example and only saves a workbook on request.
+
+完整解压 ZIP 后，在文件夹里双击 GELAnalysis.exe。请保留 DLL、resources、locales
+以及同目录的运行文件。无需安装 Python、Node.js、SnapGene 或 ChemDraw。
+本版为未签名的便携程序，系统或所在单位的策略可能限制运行。
+
+首次使用
+
+  1. 按 F1 打开操作手册，右上角可切换语言、浅色和深色。手册截图可放大。
+     点击右上角「PDF 手册」可打开随附的离线版，也可在 resources\Manual 中查看。
+  2. 手册 → 载入预处理示例 → 预览匹配。6 条中保留 3 条，解码得到 2 种多肽。
+  3. Ctrl+N 新建单轮，Ctrl+O 选择数据。主窗口直接拖入默认执行整读段质控。
+     需要拆分条码、定位可变区和解码时，请在「新建分析」中导入测序文件。
+  4. 轮间比较可以选择本地单轮或导入单轮 JSON。
+     resources\Examples\Practice 里有三轮练习、期望计数和 DEL 映射示例。
+  5. Ctrl+E 导出当前工作区，Ctrl+P 保存 PDF。图旁的 SVG 按钮单独保存矢量图。
+  6. Ctrl+L 打开项目列表，搜索、置顶或重命名。移到回收站的项目还原后请刷新列表。
+     导出前确认样本范围。单样本导出会省略全项目的处理明细、条码清单和样本表。
+
+数据与联网
+
+  升级时沿用原项目目录。首次安装的项目在 %APPDATA%\GELAnalysis\Projects。单轮项目保存区间 DNA 计数、文库设置、
+  备注、文件名和统计结果。原始输入保持不变。请在分享前检查导出的文件。
+  常规使用可离线完成。API 密钥只保留到退出，在线请求需要确认。
+  图片识别和化学连接必须由使用者复核。观察到的丰度不能单独证明活性。
+
+Getting started
+
+  Extract the entire ZIP and open GELAnalysis.exe. Keep all neighboring files and folders.
+  The portable program is unsigned. No additional runtime or API key is needed.
+  Press F1 for the illustrated manual. Switch language and theme at the top right.
+  Manual PDF opens a local copy from resources\Manual.
+  The preprocessing example retains 3 of 6 records and produces two peptide IDs.
+
+  Ctrl+N starts a round. Ctrl+O selects data. By default, a drop on the main
+  window starts whole-read QC. Use New analysis for tags, regions and decoding.
+  Compare rounds accepts local rounds or single-round JSON exports.
+  See resources\Examples\Practice for three rounds and sample DEL dictionaries.
+  Ctrl+E exports the current view. Ctrl+P saves a PDF. SVG saves a vector plot.
+
+  Ctrl+L opens Local projects. Search, pin or rename projects there. After restoring
+  an archive from the Recycle Bin, refresh the list. Check the sample selector before export.
+
+  Upgrades keep the original folder. Projects in %APPDATA%\GELAnalysis\Projects may contain DNA region counts, settings,
+  file names, notes and sample labels. Review exports before sharing. Optional online
+  requests require confirmation. The key is held in memory for this session.
+  Check diagram transcriptions and proposed products. Counts alone do not establish activity.
+
+ 
+多样本分析（Ctrl+8）
+可载入 44 个匿名样本的分布，也可在 Examples 的 Count-tables 中找到表格和登记表示例。多样本会话不自动存入本地项目，退出前请导出。
+
+Count matrices (Ctrl+8)
+Open the 44-sample example or see Count-tables under Examples. Export before quitting. This separate workspace does not modify your projects.

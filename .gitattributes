@@ -1,0 +1,15 @@
+# Preserve the original bytes of bundled resources on every platform.
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.icns binary
+*.pdf binary
+*.zip binary
+*.gz binary
+*.dna binary
+*.xlsx binary
+Examples/** -text
+Web/third-party/** -text
+Web/indigo.js -text -diff
+Web/ocl.js -text -diff
+Web/editor-resources.js -text -diff

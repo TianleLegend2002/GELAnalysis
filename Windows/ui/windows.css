@@ -1,0 +1,27 @@
+/* The Windows title bar and menu are outside the content area. */
+html,body{font-family:"Segoe UI Variable Text","Segoe UI","Microsoft YaHei UI","PingFang SC",Arial,sans-serif}
+code,.mono{font-family:Consolas,"Cascadia Mono",monospace}
+.side{padding-top:18px;width:222px}
+.brand{gap:6px}
+.topbar{padding-top:0}
+.new kbd{font-size:11px;letter-spacing:.06px}
+#creation .chooseFolder{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#creation .chooseFolder>#pending{min-width:0;flex:1}
+#creation .chooseFolder:has(.files){flex-direction:column-reverse;align-items:stretch;gap:4px}
+#creation .chooseFolder:has(.files)>button{align-self:flex-end}
+.history{min-height:0}
+.dialogheader{flex-shrink:0}
+.dialogfooter{flex-shrink:0}
+.dialogbody{overscroll-behavior:contain}
+*{scrollbar-width:thin;scrollbar-color:#c5cfde transparent}
+@media screen and (max-width:1150px){
+ .side{width:198px}.new{gap:6px;padding-inline:10px}.topbar{padding-top:0}
+ .brand{gap:4px}.new kbd{font-size:10px}
+}
+@media screen and (max-height:725px){
+ .side{padding-top:10px;padding-bottom:8px}
+ .navlabel{margin-top:12px}
+}
+@media screen and (max-height:600px){
+ .side{overflow-y:auto}.history{flex:1 1 auto;min-height:36px;max-height:none;overflow:auto}.local{padding-bottom:0}
+}
