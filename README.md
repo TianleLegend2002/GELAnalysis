@@ -4,11 +4,13 @@ GELAnalysis 是一款适用于 macOS 和 Windows 的测序文库分析桌面应�
 
 A desktop application for sequencing library analysis on macOS and Windows. Routine analysis runs locally. The interface is available in English and Simplified Chinese.
 
-[中文手册](output/pdf/GELAnalysis-Manual-zh-CN.pdf) · [English manual](output/pdf/GELAnalysis-Manual-en.pdf) · [Windows](Windows/README.md) · [方法与参考文献](METHODS.md)
+[软件下载 / Downloads](https://github.com/TianleLegend2002/GELAnalysis-downloads/releases/tag/v1.0.0-beta.1) · [中文手册](https://github.com/TianleLegend2002/GELAnalysis-downloads/releases/download/v1.0.0-beta.1/GELAnalysis-Manual-zh-CN.pdf) · [English manual](https://github.com/TianleLegend2002/GELAnalysis-downloads/releases/download/v1.0.0-beta.1/GELAnalysis-Manual-en.pdf) · [Windows](Windows/README.md) · [方法与参考文献](METHODS.md)
 
 ![GELAnalysis guided tour](Preview/Guided-tour-en.png)
 
 © 2026 GELAnalysis
+
+不允许修改、商用。
 
 软件署名显示在侧栏底部。Mac 在「GELAnalysis → 关于 GELAnalysis」查看，Windows 在「帮助 → 关于 GELAnalysis」查看。该标识仅用于软件和操作手册，分析图和用户导出的文件不加水印。第三方组件沿用各自的许可和署名。
 
