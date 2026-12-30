@@ -1,0 +1,7 @@
+﻿file,sample,group,round,replicate,tech,molecule,note
+Lib-01_R1_001.fastq.gz,Lib-01,批次 A,,1,Phage Display,多肽,模拟数据，仅演示文件质检
+Lib-01_R2_001.fastq.gz,Lib-01,批次 A,,1,Phage Display,多肽,模拟数据，仅演示文件质检
+Lib-02_R1_001.fastq.gz,Lib-02,批次 A,,2,Phage Display,多肽,模拟数据，仅演示文件质检
+Lib-02_R2_001.fastq.gz,Lib-02,批次 A,,2,Phage Display,多肽,模拟数据，仅演示文件质检
+Lib-03_R1_001.fastq.gz,Lib-03,批次 B,,3,Phage Display,多肽,模拟数据，仅演示文件质检
+Lib-03_R2_001.fastq.gz,Lib-03,批次 B,,3,Phage Display,多肽,模拟数据，仅演示文件质检
